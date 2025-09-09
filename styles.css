@@ -1,0 +1,130 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2em;
+  color: #2c3e50;
+}
+
+header p {
+  font-size: 1.1em;
+  color: #555;
+}
+
+/* Profile photo */
+.profile-photo img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #2c3e50;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Centered intro image */
+.intro-image {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.intro-image img {
+  max-width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Section styling */
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin: 20px 0 15px;
+  color: #2c3e50;
+}
+
+h3 {
+  margin: 15px 0 10px;
+  color: #34495e;
+}
+
+ul {
+  margin-left: 20px;
+  list-style-type: square;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #2c3e50;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #777;
+}
+
+
+/* Intro image with right-aligned caption */
+.intro-image {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.intro-image figure {
+  text-align: right; /* align caption to right */
+  max-width: 80%;
+}
+
+.intro-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: block;
+  margin: 0 auto;
+}
+
+.intro-image figcaption {
+  margin-top: 5px;
+  font-size: 0.8em;   /* smaller text */
+  color: #666;        /* softer gray */
+  font-style: italic;
+}
